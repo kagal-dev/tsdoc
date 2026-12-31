@@ -37,5 +37,5 @@
     "typescript": "^5.9.3",
     "vitest": "^4.1.10"
   },
-  "packageManager": "pnpm@10.33.4+sha512.1c67b3b359b2d408119ba1ed289f34b8fc3c6873412bec6fd264fbdc82489e510fcbecb9ce9d22dae7f3b76269d8441046014bdca53b9979cd7a561ad631b800"
+  "packageManager": "pnpm@10.34.11+sha512.bc4e8c2463d446173e639aec3a8182c91c420c54f168438c6b5f1547067a60a62ce7e120965f3c4d2c0d642864b6c883a73eb2cfb3bd6fe69abe2da83606866c"
 }
